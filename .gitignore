@@ -1,0 +1,73 @@
+# =========================
+# Node.js
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Build outputs
+# =========================
+dist/
+build/
+coverage/
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Docker
+# =========================
+*.tar
+docker-compose.override.yml
+
+# =========================
+# Kubernetes
+# =========================
+*.kubeconfig
+.kube/
+
+# =========================
+# Jenkins
+# =========================
+jenkins_home/
+*.jenkins
+
+# =========================
+# Test artifacts
+# =========================
+test-results/
+reports/
+
+# =========================
+# Misc
+# =========================
+.cache/
+.tmp/
+temp/
