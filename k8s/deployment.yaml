@@ -1,0 +1,29 @@
+apiVersion : apps/v1
+kind : Deployment
+metadata:
+  name : hello-deployment
+  namespace : hello
+spec :
+  replicas : 2
+  selector :
+    matchLabels:
+      app : hello
+  template:
+    metadata:
+      labels:
+        app : hello
+      spec :
+        containers: 
+          - name: backend
+            image: hi
+            ports: 
+              - containerPort: 5000
+            
+          - name: frontend
+            image: image
+            ports:
+              - containerPort: 80
+    
+      
+
+
